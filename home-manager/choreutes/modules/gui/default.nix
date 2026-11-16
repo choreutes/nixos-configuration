@@ -83,35 +83,6 @@ in
         themeFile = "PaperColor_dark";
       };
 
-      qutebrowser = {
-        enable = true;
-
-        settings = {
-          colors.tabs = {
-            selected = {
-              even = {
-                bg = "#eff0f1";
-                fg = "#232627";
-              };
-              odd = {
-                bg = "#eff0f1";
-                fg = "#232627";
-              };
-            };
-          };
-
-          content.default_encoding = "utf-8";
-
-          downloads.position = "bottom";
-
-          scrolling = {
-            smooth = true;
-          };
-
-          tabs.show = "multiple";
-        };
-      };
-
       ssh = {
         enable = true;
         enableDefaultConfig = false;
