@@ -37,6 +37,7 @@ in {
       flac
       kid3
       vorbis-tools
+      whipper
     ];
 
     programs.beets = {
