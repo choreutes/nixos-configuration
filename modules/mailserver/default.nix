@@ -39,7 +39,7 @@
 
       x509.useACMEHost = "www.choreutes.de";
 
-      stateVersion = 3;
+      stateVersion = 5;
     };
   };
 }
