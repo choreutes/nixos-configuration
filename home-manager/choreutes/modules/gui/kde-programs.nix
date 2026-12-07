@@ -26,7 +26,6 @@ in
       kpat          # card game
       ksudoku       # sudoku
       plasma-nm     # NetworkManager applet
-      wacomtablet   # KDE settings for touch screens
     ];
 
     services.kdeconnect = {

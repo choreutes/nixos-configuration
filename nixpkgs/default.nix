@@ -11,7 +11,6 @@ let
   unfree-predicate = pkg: builtins.elem (lib.getName pkg) [ "claude-code" "steam-unwrapped" ];
 
   unstable-previews-overlay = final: prev: {
-    concord-tui = pkgs-unstable.concord-tui;
     papis = pkgs-unstable.papis.override { withOptDeps = true; };
   };
 
