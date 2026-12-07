@@ -8,7 +8,7 @@
 }:
 
 let
-  unfree-predicate = pkg: builtins.elem (lib.getName pkg) [ "claude-code" "cups-brother-hll2340dw" "zoom" "steam-unwrapped" ];
+  unfree-predicate = pkg: builtins.elem (lib.getName pkg) [ "claude-code" "steam-unwrapped" ];
 
   unstable-previews-overlay = final: prev: {
     concord-tui = pkgs-unstable.concord-tui;

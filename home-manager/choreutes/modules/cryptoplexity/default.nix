@@ -17,7 +17,6 @@ in
     home = {
       packages = with pkgs; [
         openconnect
-        zoom-us
         zulip
         zulip-term
       ];

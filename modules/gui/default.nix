@@ -69,16 +69,6 @@
       # Smartcard daemon (required for Yubico Authenticator to work)
       pcscd.enable = true;
 
-      printing = {
-        enable = true;
-
-        drivers = with pkgs; [
-          gutenprint
-          hplip
-          cups-brother-hll2340dw
-        ];
-      };
-
       smartd.enable = true;
     };
   };
