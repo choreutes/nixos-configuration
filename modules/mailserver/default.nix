@@ -41,5 +41,7 @@
 
       stateVersion = 5;
     };
+
+    services.unbound.enable = true;
   };
 }

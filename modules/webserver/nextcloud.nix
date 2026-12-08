@@ -10,8 +10,6 @@
       enable = true;
 
       config = {
-        adminuser = "admin";
-        adminpassFile = "/etc/secrets/nextcloud_admin.pw";
         dbtype = "mysql";
       };
 

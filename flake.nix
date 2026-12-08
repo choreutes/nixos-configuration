@@ -118,7 +118,7 @@
 
           inherit nixpkgs nixpkgs-unstable home-manager;
 
-          extraModules = [ nixos-mailserver.nixosModule ];
+          extraModules = [ nixos-mailserver.nixosModules.mailserver ];
 
           flake-inputs = { inherit nixvim; };
         };
