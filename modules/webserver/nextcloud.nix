@@ -27,7 +27,7 @@
 
       https = true;
 
-      package = pkgs.nextcloud33;
+      package = pkgs.nextcloud34;
     };
   };
 }
