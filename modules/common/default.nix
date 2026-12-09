@@ -45,8 +45,6 @@
       avahi.enable = true;
 
       fwupd.enable = true;
-
-      resolved.enable = true;
     };
 
     users.mutableUsers = false;

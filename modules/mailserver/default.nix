@@ -42,6 +42,11 @@
       stateVersion = 5;
     };
 
-    services.unbound.enable = true;
+    services = {
+      # Necessary because the networkd module enables it by default
+      resolved.enable = false;
+
+      unbound.enable = true;
+    };
   };
 }
