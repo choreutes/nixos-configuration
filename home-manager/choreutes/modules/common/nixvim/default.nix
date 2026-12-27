@@ -214,7 +214,23 @@
         }
       ];
     };
+
     nix.enable = true;
+
+    nvim-ufo.enable = true;
+
+    treesitter = {
+      enable = true;
+
+      folding.enable = true;
+      indent.enable = true;
+      highlight = {
+        enable = true;
+
+        disable = [ "latex" ];
+      };
+    };
+
     vimtex = {
       enable = true;
 
