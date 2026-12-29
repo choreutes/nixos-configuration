@@ -1,21 +1,30 @@
 {
-  config,
+  nixpkgs-unstable,
+  firefox-addons
+}:
+
+{
   lib,
   pkgs,
-  pkgs-unstable,
-  flake-inputs,
   ...
 }:
 
 let
   unfree-predicate = pkg: builtins.elem (lib.getName pkg) [ "claude-code" "steam-unwrapped" ];
 
+  pkgs-unstable = import nixpkgs-unstable {
+    config.allowUnfreePredicate = (unfree-predicate);
+
+    system = pkgs.stdenv.hostPlatform.system;
+  };
+
   unstable-previews-overlay = final: prev: {
+    claude-code = pkgs-unstable.claude-code;
     papis = pkgs-unstable.papis.override { withOptDeps = true; };
   };
 
   firefox-addons-overlay = final: prev: {
-    firefox-addons = flake-inputs.firefox-addons.packages.${prev.stdenv.hostPlatform.system};
+    firefox-addons = firefox-addons.packages.${prev.stdenv.hostPlatform.system};
   };
 in
   {

@@ -66,7 +66,7 @@
 
             ./hosts/${host.directory}/configuration.nix
             ./home-manager.nix
-            ./nixpkgs
+            (import ./nixpkgs { inherit firefox-addons nixpkgs-unstable; })
             {
               home-manager.users.choreutes = import ./home-manager/choreutes/hosts/${host.name}/home.nix;
 
@@ -76,8 +76,6 @@
 
           specialArgs = {
             inherit flake-inputs;
-
-            pkgs-unstable = (import nixpkgs-unstable) { inherit (host) system; };
           };
 
           inherit (host) system;
@@ -96,7 +94,7 @@
 
           extraModules = [ nixos-hardware.nixosModules.lenovo-thinkpad-l14-amd ];
 
-          flake-inputs = { inherit firefox-addons nixvim; };
+          flake-inputs = { inherit nixvim; };
         };
 
         domovoi = mkStableNixOSConfiguration {
@@ -108,7 +106,7 @@
 
           inherit nixpkgs nixpkgs-unstable home-manager;
 
-          flake-inputs = { inherit firefox-addons nixvim; };
+          flake-inputs = { inherit nixvim; };
         };
 
         opal = mkStableNixOSConfiguration {
