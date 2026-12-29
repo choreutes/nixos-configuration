@@ -113,6 +113,8 @@ in
           };
         };
       };
+
+      zed-editor.enable = true;
     };
 
     services = {
