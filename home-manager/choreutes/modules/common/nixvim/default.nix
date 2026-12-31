@@ -166,6 +166,10 @@
     ignorecase = true;
     smartcase = true;
 
+    foldenable = true;
+    foldlevel = 99;
+    foldlevelstart = 99;
+
     splitbelow = true;
     splitright = true;
 
@@ -217,7 +221,7 @@
 
     nix.enable = true;
 
-    nvim-ufo.enable = true;
+    origami.enable = true;
 
     treesitter = {
       enable = true;
